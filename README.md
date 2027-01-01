@@ -1,5 +1,7 @@
 # SuperMart Global Sales Analysis
 
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
+
 Data cleaning and analysis in Excel on a deliberately messy sales dataset: losses, customer segments and profit.
 
 ![Dashboard preview](images/dashboard.png)
@@ -39,3 +41,9 @@ Download the workbook and open it in Microsoft Excel (desktop). Slicers and the 
 ## Acknowledgment
 
 Thanks to **Ahmed Abd Elbaky** for helping me learn Excel professionally.
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
